@@ -1,6 +1,8 @@
 <#
 .SYNOPSIS
-    This PowerShell script ensures that the maximum size of the Windows Application event log is at least 32768 KB (32 MB).
+    Sets the maximum size of the Windows Application event log to 32768 KB (32 MB) or greater, so events are not
+    overwritten before they can be collected and reviewed. Windows 11 twin of the course sample WN10-AU-000500.
+
 
 .NOTES
     Author          : Busayo O
@@ -10,20 +12,20 @@
     Last Modified   : 2024-10-21
     Version         : 1.0
     CVEs            : N/A
-    Plugin IDs      : N/A
+    Plugin IDs      : N/A (Tenable compliance audit: DISA Microsoft Windows 11 STIG v2r9)
     STIG-ID         : WN11-AU-000500
     
 
 .TESTED ON
-    Date(s) Tested  : 
-    Tested By       : 
-    Systems Tested  : 
-    PowerShell Ver. : 
+    Date(s) Tested  : 2026-10-21
+    Tested By       : Busayo O
+    Systems Tested  : (vm-final-lab-Bu)Windows 11 Pro 25H2, Azure, Cyber Range 4
+    PowerShell Ver. : 5.1
 
 .USAGE
-    Put any usage instructions here.
-    Example syntax:
-    PS C:\> .\__remediation_template(STIG-ID-WN10-AU-000500).ps1 
+    Run in an elevated (Administrator) PowerShell on the VM:
+    PS C:\> .\WN10-AU-000500.ps1 
+     Then rescan with Tenable ("vm-final-lab-Bu DISA STIG scan (Win 11)") and confirm WN11-AU-000500 shows Passed.
 #>
 
 # Define the registry path and value
