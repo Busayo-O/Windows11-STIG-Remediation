@@ -1,4 +1,5 @@
-<!-- banner --><a href="https://github.com/kenmwara"><img src="https://raw.githubusercontent.com/kenmwara/kenmwara/main/assets/brand/card-stig.png?v=1c210d14f2" 
+<img width="1212" alt="image" src="https://i.imgur.com/oBYdMHM.png">
+
 
 # Windows 11 STIG remediation
 
@@ -13,9 +14,9 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 
 ## At a glance
 
-<img src="images/flow.png" width="100%" alt="Flow diagram: how each failed setting was fixed and proven. Start: run the DISA Windows 11 STIG audit as a scan that logs in: 258 checks, 142 failed (the scan needs the firewall opened, Remote Registry on and remote UAC relaxed, all put back afterwards). Take the next failed finding; ten were chosen (the host-firewall finding kept failing with Windows' own tools, so it was swapped). Write one PowerShell script that sets exactly that setting and prints the value back, run it as Administrator, rescan. Did the finding move from Failed to Passed? No: fix the script (the first security-log fix of 1,024,000 KB failed; the scan needed 5,120,000). Yes: any of the ten still to fix? Yes: next finding. No: end, 10 of 10 failed to passed; failed checks 142 to 131, passed 105 to 116.">
+<img width="1212" alt="image" src="https://i.imgur.com/ba2jlRG.png">
 
-<sub>Editable diagram: [images/flow.drawio](images/flow.drawio) (opens in diagrams.net).</sub>
+
 
 ## The ten settings
 
