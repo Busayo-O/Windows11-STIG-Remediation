@@ -64,4 +64,4 @@ value their STIG checks; review them before running anywhere that is not a lab.
 
 ---
 
-Ken Kariuki · [github.com/kenmwara](https://github.com/kenmwara) · [linkedin.com/in/kenmwara](https://linkedin.com/in/kenmwara)
+ 
