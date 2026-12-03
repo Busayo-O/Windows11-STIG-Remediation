@@ -27,6 +27,20 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 
 | STIG ID | Finding | Before | After | Script |
 |---|---|---|---|---|
+| WN11-AU-000500 | Audit Detailed Tracking - Process Creation (Success) | Failed | Passed | [WN11-AU-000500.ps1](Scripts/WN11-AU-000500.ps1) |
+| WN11-SO-000030 | Audit subcategory settings must override category settings | Failed | Passed | [WN11-SO-000030.ps1](scripts/WN11-SO-000030.ps1) |
+| WN11-AU-000500 | Application event log size ≥ 32768 KB | Failed | Passed | [WN11-AU-000500.ps1](scripts/WN11-AU-000500.ps1) |
+| WN11-AU-000505 | Security event log size (one week of records; 5120000 KB in this audit) | Failed | Passed | [WN11-AU-000505.ps1](scripts/WN11-AU-000505.ps1) |
+| WN11-AU-000510 | System event log size ≥ 32768 KB | Failed | Passed | [WN11-AU-000510.ps1](scripts/WN11-AU-000510.ps1) |
+| WN11-00-000150 | Structured Exception Handling Overwrite Protection (SEHOP) enabled | Failed | Passed | [WN11-00-000150.ps1](scripts/WN11-00-000150.ps1) |
+| WN11-00-000175 | Secondary Logon service disabled | Failed | Passed | [WN11-00-000175.ps1](scripts/WN11-00-000175.ps1) |
+| WN11-CC-000005 | Camera access from the lock screen disabled | Failed | Passed | [WN11-CC-000005.ps1](scripts/WN11-CC-000005.ps1) |
+| WN11-CC-000038 | WDigest authentication disabled | Failed | Passed | [WN11-CC-000038.ps1](scripts/WN11-CC-000038.ps1) |
+| WN11-CC-000326 | PowerShell script block logging enabled | Failed | Passed | [WN11-CC-000326.ps1](scripts/WN11-CC-000326.ps1) |
+
+
+| STIG ID | Finding | Before | After | Script |
+|---|---|---|---|---|
 
 | WN11-AU-000510 | Audit subcategory settings must override category settings | Failed | Passed | [WN11-AU-000500.ps1](Scripts/WN11-AU-000500.ps1) |  
 | WN11-CC-000120 | Application event log size ≥ 32768 KB | Failed | Passed | [WN11-AU-000500.ps1](scripts/WN11-AU-000500.ps1) |
