@@ -14,15 +14,15 @@
     STIG-ID         : WN11-AU-000510
 
 .TESTED ON
-    Date(s) Tested  : 
-    Tested By       : 
-    Systems Tested  : 
-    PowerShell Ver. : 
+    Date(s) Tested  : 2026-10-25
+    Tested By       : Busayo O
+    Systems Tested  : vm-final-lab-Bu (Windows 11 Pro 25H2, Azure, Cyber Range 4)
+    PowerShell Ver. : 5.1
 
 .USAGE
-    Put any usage instructions here.
-    Example syntax:
-    PS C:\> .\STIG-ID-WN11-AU-000510.ps1 
+    Run in an elevated (Administrator) PowerShell on the VM:
+    PS C:\> .\WN11-AU-000510.ps1
+    Then rescan with Tenable ("vm-final-lab-Bu DISA STIG scan (Win 11)") and confirm WN11-AU-000510 shows Passed.
 #>
 
 $RegistryPath = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\EventLog\System"
