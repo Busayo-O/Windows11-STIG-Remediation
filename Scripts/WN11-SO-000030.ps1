@@ -9,26 +9,24 @@
     GitHub          : github.com/Busayo-O/
     Date Created    : 2026-10-21
     Last Modified   : 2026-10-21
-    Version         : 2.0
+    Version         : 1.0
     CVEs            : N/A
-    Plugin IDs      : N/A
+    Plugin IDs      : N/A (Tenable compliance audit: DISA Microsoft Windows 11 STIG v2r9)
     STIG-ID         : WN11-SO-000030
     
 
 .TESTED ON
-    Date(s) Tested  : 
-    Tested By       : 
-    Systems Tested  : 
-    PowerShell Ver. : 
+    Date(s) Tested  : 2026-10-21
+    Tested By       : Busayo 0
+    Systems Tested  : (vm-final-lab-Bu (Windows 11 Pro 25H2, Azure, Cyber Range 4)
+    PowerShell Ver. : 5.1
 
 .USAGE
-    Put any usage instructions here.
-    Example syntax:
-    PS C:\> \STIG-ID-WN11-SO-000030.ps1 
+    Run in an elevated (Administrator) PowerShell on the VM:
+    PS C:\> .\WN11-CC-000030.ps1
+    Then rescan with Tenable ("vm-final-lab-Bu win11 DISA STIG scan (Win 11)") and confirm WN11-CC-000030 shows Passed.
 #>
 
-# YOUR CODE GOES HERE#requires -RunAsAdministrator
-$ErrorActionPreference = 'Stop'
 
 $BasePath = 'HKLM:\SYSTEM\CurrentControlSet\Control\Lsa'
 $BackupFile = Join-Path $env:SystemDrive (
@@ -40,14 +38,12 @@ $BackupFile = Join-Path $env:SystemDrive (
     'HKLM\SYSTEM\CurrentControlSet\Control\Lsa' `
     $BackupFile /y
 
-if ($LASTEXITCODE -ne 0) {
-    throw 'Registry backup failed. No changes were made.'
-}
+# Create the key if this VM doesn't have it yet.
+if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
+New-ItemProperty -Path $path -Name 'SCENoApplyLegacyAuditPolicy' -Value 1 -PropertyType DWord -Force | Out-Null
 
-# Ensure the base key exists.
-if (-not (Test-Path -LiteralPath $BasePath)) {
-    throw "Expected Windows registry key was not found: $BasePath"
-}
+# Show the result: expect SCENoApplyLegacyAuditPolicy = 1.
+Get-ItemProperty -Path $path -Name 'SCENoApplyLegacyAuditPolicy' | Select-Object SCENoApplyLegacyAuditPolicy
 
 # Apply selected DWORD settings from the supplied export.
 $DwordSettings = [ordered]@{
