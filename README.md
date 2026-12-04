@@ -35,7 +35,7 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 | WN11-CC-000165 | Unauthenticated RPC clients restricted from connecting to the RPC server. | Failed | Passed | [WN11-00-000165.ps1](Scripts/WN11-CC-000165.ps1) |
 | WN11-CC-000200 | Administrator accounts must not be enumerated during elevation. | Failed | Passed | [WN11-00-000200.ps1](Scripts/WN11-CC-000200.ps1) |
 | WN11-CC-000205 | Windows Telemetry must not be configured to Full | Failed | Passed | [WN11-CC-000205.ps1](Scripts/WN11-CC-000205.ps1) |
-| WN11-CC-000038 | WDigest authentication disabled | Failed | Passed | [WN11-CC-000038.ps1](scripts/WN11-CC-000038.ps1) |
+| WN11-CC-000030 | Audit policy using subcategories must be enabled | Failed | Passed | [WN11-CC-000030.ps1](Scripts/WN11-SO-000030.ps1 |
 | WN11-CC-000326 | PowerShell script block logging enabled | Failed | Passed | [WN11-CC-000326.ps1](scripts/WN11-CC-000326.ps1) |
 
 
