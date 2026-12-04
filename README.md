@@ -33,7 +33,7 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 | WN11-CC-000145 |Password password on resume from sleep (on battery) | Failed | Passed | [WN11-AU-000145.ps1](Scripts/WN11-CC-000145.ps1) |
 | WN11-CC-000155 | Solicited Remote Assistance not allowed | Failed | Passed | [WN11-AU-000155.ps1](Scripts/WN11-CC-000155.ps1) |
 | WN11-CC-000165 | Unauthenticated RPC clients restricted from connecting to the RPC server. | Failed | Passed | [WN11-00-000165.ps1](Scripts/WN11-CC-000165.ps1) |
-| WN11-00-000175 | Secondary Logon service disabled | Failed | Passed | [WN11-00-000175.ps1](scripts/WN11-00-000175.ps1) |
+| WN11-CC-000200 | Administrator accounts must not be enumerated during elevation. | Failed | Passed | [WN11-00-000200.ps1](Scripts/WN11-CC-000200.ps1) |
 | WN11-CC-000005 | Camera access from the lock screen disabled | Failed | Passed | [WN11-CC-000005.ps1](scripts/WN11-CC-000005.ps1) |
 | WN11-CC-000038 | WDigest authentication disabled | Failed | Passed | [WN11-CC-000038.ps1](scripts/WN11-CC-000038.ps1) |
 | WN11-CC-000326 | PowerShell script block logging enabled | Failed | Passed | [WN11-CC-000326.ps1](scripts/WN11-CC-000326.ps1) |
