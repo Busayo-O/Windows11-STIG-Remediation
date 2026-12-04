@@ -27,8 +27,8 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 
 | STIG ID | Finding | Before | After | Script |
 |---|---|---|---|---|
-| WN11-AU-000500 | Application event log size is greater than 32768 KB | Failed | Passed | [WN11-AU-000500.ps1](Scripts/WN11-AU-000500.ps1) |
-| WN11-SO-000030 | Audit subcategory settings must override category settings | Failed | Passed | [WN11-SO-000030.ps1](scripts/WN11-SO-000030.ps1) |
+| WN11-AU-000500 | Application event log size is equal to or greater than 32768 KB | Failed | Passed | [WN11-AU-000500.ps1](Scripts/WN11-AU-000500.ps1) |
+| WN11-SO-000510 | System event log size ≥ 32768 KB | Failed | Passed | [WN11-SO-0000510.ps1](Scripts/WN11-SO-0000510.ps1) |
 | WN11-AU-000500 | Application event log size ≥ 32768 KB | Failed | Passed | [WN11-AU-000500.ps1](scripts/WN11-AU-000500.ps1) |
 | WN11-AU-000505 | Security event log size (one week of records; 5120000 KB in this audit) | Failed | Passed | [WN11-AU-000505.ps1](scripts/WN11-AU-000505.ps1) |
 | WN11-AU-000510 | System event log size ≥ 32768 KB | Failed | Passed | [WN11-AU-000510.ps1](scripts/WN11-AU-000510.ps1) |
