@@ -29,17 +29,9 @@ $RegistryPath = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\EventLog\System"
 $ValueName = "MaxSize"
 $ValueData = 32768
 
-# Create the registry key if it does not exist
-if (-not (Test-Path -Path $RegistryPath)) {
-    New-Item -Path $RegistryPath -Force | Out-Null
-}
+# The policy key does not exist on a fresh VM, so create it first.
+if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
+New-ItemProperty -Path $path -Name 'MaxSize' -Value 32768 -PropertyType DWord -Force | Out-Null
 
-# Set MaxSize as a DWORD value
-New-ItemProperty -Path $RegistryPath `
-    -Name $ValueName `
-    -Value $ValueData `
-    -PropertyType DWord `
-    -Force | Out-Null
-
-# Verify the setting
-Get-ItemProperty -Path $RegistryPath -Name $ValueName
+# Show the result: expect MaxSize = 32768.
+Get-ItemProperty -Path $path -Name 'MaxSize' | Select-Object MaxSize
