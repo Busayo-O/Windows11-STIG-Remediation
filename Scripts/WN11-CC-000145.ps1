@@ -33,7 +33,7 @@ $DesiredValue = 1
 if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
 New-ItemProperty -Path $path -Name 'DCSettingIndex' -Value 1 -Force -ErrorAction Stop | Out-Null
 
-# Show the result: expect PasswordPrompt = 1.
+# Show the result: expect DCSettingIndex = 1.
 Get-ItemProperty -Path $path -Name 'DCSettingIndex' | Select-Object PasswordPrompt
 
 
