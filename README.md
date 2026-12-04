@@ -30,7 +30,7 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 | WN11-AU-000500 | Application event log size is equal to or greater than 32768 KB | Failed | Passed | [WN11-AU-000500.ps1](Scripts/WN11-AU-000500.ps1) |
 | WN11-AU-000510 | System event log size ≥ 32768 KB | Failed | Passed | [WN11-SO-0000510.ps1](Scripts/WN11-AU-000510.ps1) |
 | WN11-CC-000120 | UI not displayed on logon screen | Failed | Passed | [WN11-CC-000120.ps1](Scripts/WN11-CC-000120.ps1) |
-| WN11-AU-000505 | Security event log size (one week of records; 5120000 KB in this audit) | Failed | Passed | [WN11-AU-000505.ps1](scripts/WN11-AU-000505.ps1) |
+| WN11-CC-000145 |Password password on resume from sleep (on battery) | Failed | Passed | [WN11-AU-000145.ps1](Scripts/WN11-CC-000145.ps1) |
 | WN11-AU-000510 | System event log size ≥ 32768 KB | Failed | Passed | [WN11-AU-000510.ps1](scripts/WN11-AU-000510.ps1) |
 | WN11-00-000150 | Structured Exception Handling Overwrite Protection (SEHOP) enabled | Failed | Passed | [WN11-00-000150.ps1](scripts/WN11-00-000150.ps1) |
 | WN11-00-000175 | Secondary Logon service disabled | Failed | Passed | [WN11-00-000175.ps1](scripts/WN11-00-000175.ps1) |
