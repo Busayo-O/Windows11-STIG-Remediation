@@ -32,5 +32,5 @@ $Path = "HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\RPC"
 if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
 New-ItemProperty -Path $path -Name 'RestrictRemoteClients' -Value 1 -PropertyType DWord -Force | Out-Null
 
-# Show the result: expect UseLogonCredential = 0.
+# Show the result: expect RestrictRemoteClients = 1.
 Get-ItemProperty -Path $path -Name 'RestrictRemoteClients' | Select-Object UseLogonCredential
