@@ -9,8 +9,8 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 
 - **Checklist:** DISA Microsoft Windows 11 STIG v2r9, validated via Tenable compliance scan.
 - **Target:** Windows 11 Pro 25H2 virtual machine on Azure LOG(N) Pacific Cyber Range.
-- **Before:** 258 checks, 142 failed, 11 warnings, 105 passed (Oct 2026).
-- **After:** 258 checks, 131 failed, 11 warnings, 116 passed. All 10 targeted settings now pass.
+- **Before:** 258 checks, 150 failed, 11 warnings, 108 passed (Oct 2026).
+- **After:** 258 checks, 126 failed, 11 warnings, 132 passed. All 10 targeted settings now pass.
 
 ## At a glance
 
