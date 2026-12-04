@@ -1,4 +1,4 @@
-<img width="1212" alt="image" src="https://i.imgur.com/oBYdMHM.png">
+<img width="1212" alt="image" src="https://i.imgur.com/k4fV7gV.png">
 
 
 # Windows 11 STIG remediation
@@ -14,13 +14,13 @@ This Project targets the DISA STIG for Windows 11,the security hardening standar
 
 ## At a glance
 
-<img width="1212" alt="image" src="https://i.imgur.com/ba2jlRG.png">
+<img width="1212" alt="image" src="https://i.imgur.com/cnLQ6Xp.png">
 
 
 
 ## The ten settings
 
-<img width="1212" alt="image" src="https://i.imgur.com/aKyq6QH.png">
+<img width="1212" alt="image" src="https://i.imgur.com/KVa4Jia.png">
 
 
 <details><summary>The ten as a table, with checklist IDs and scripts</summary>
