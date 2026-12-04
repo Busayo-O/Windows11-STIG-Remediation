@@ -27,10 +27,10 @@ $DesiredValue = 0
 
 # Create the key if this VM doesn't have it yet.
 if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
-New-ItemProperty -Path $path -Name 'DisableSolicitedRemoteAssistance' -ValueName "fAllowToGtHelp" -Value 0 -PropertyType DWord -Force | Out-Null
+New-ItemProperty -Path $path -Name "fAllowToGtHelp" -Value 0 -PropertyType DWord -Force | Out-Null
 
-# Show the result: expect NoLockScreenCamera = 1.
-Get-ItemProperty -Path $path -Name 'DisableSolicitedRemoteAssistance' -ValueName"fAllowToGtHelp" | Select-Object fAllowToGtHelp
+# Show the result: expect fAllowToGetHelp = 0.
+Get-ItemProperty -Path $path -Name"fAllowToGtHelp" | Select-Object fAllowToGtHelp
 
 
 
