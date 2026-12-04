@@ -31,17 +31,10 @@ $RegistryPath = "HKLM:\SOFTWARE\Policies\Microsoft\Windows\System"
 $ValueName = "DontDisplayNetworkSelectionUI"
 $DesiredValue = 1
 
-try {
-    if (-not (Test-Path -LiteralPath $RegistryPath)) {
-        New-Item -Path $RegistryPath -Force -ErrorAction Stop |
-            Out-Null
-    }
 
-    if ($ActualValue -eq $DesiredValue) {
-        Write-Host "COMPLIANT: WN11-CC-000120" 
    # Create the key if this VM doesn't have it yet.
 if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
-New-ItemProperty -Path $path -ValueName $RegistryPath -Force -ErrorAction Stop| Out-Null
+New-ItemProperty -Path $path -ValueName "DontDisplayNetworkSelectionUI" -Value 1 $RegistryPath -Force -ErrorAction Stop| Out-Null
 
-# Show the result: expect DesiredValue = 1.
-Get-ItemProperty -Path $path -ValueName  | Select-Object "DontDisplayNetworkSelectionUI"
+# Show the result: expect DontDisplayNetworkSelectionUI = 1.
+Get-ItemProperty -Path $path -Name 'DontDisplayNetworkSelectionUI'  | Select-Object "DontDisplayNetworkSelectionUI"
