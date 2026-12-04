@@ -8,8 +8,9 @@
     GitHub          : github.com/Busayo-O
     Date Created    : 2026-10-25
     Last Modified   : 2026-10-25    
+    Version         : 1.0
     CVEs            : N/A
-    Plugin IDs      : N/A
+    Plugin IDs      : N/A (Tenable compliance audit: DISA Microsoft Windows 11 STIG v2r9)
     STIG-ID         : WN11-AU-000510
 
 .TESTED ON
