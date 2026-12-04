@@ -31,10 +31,10 @@ $DesiredValue = 1
 
 # Create the key if this VM doesn't have it yet.
 if (-not (Test-Path $path)) { New-Item -Path $path -Force | Out-Null }
-New-ItemProperty -Path $path -Name 'Password Propmt' -Value 1 -Force -ErrorAction Stop | Out-Null
+New-ItemProperty -Path $path -Name 'DCSettingIndex' -Value 1 -Force -ErrorAction Stop | Out-Null
 
 # Show the result: expect PasswordPrompt = 1.
-Get-ItemProperty -Path $path -Name 'Password Prompt' | Select-Object PasswordPrompt
+Get-ItemProperty -Path $path -Name 'DCSettingIndex' | Select-Object PasswordPrompt
 
 
     
